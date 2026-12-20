@@ -2,7 +2,7 @@
 
 I’m a computer science student at **VIT Chennai** (B.Tech., 2029) looking for a **software engineering internship**. I build Android apps and web APIs, and I work on drone simulations for flood rescue.
 
-[LinkedIn](https://www.linkedin.com/in/pratik-raj-1330b8376/) · [Email me](mailto:prarik23raj@gmail.com) · [Portfolio](https://o5pratik.github.io/pratik-raj-cyber-portfolio/)
+**[Résumé (PDF)](https://github.com/o5pratik/o5pratik/blob/main/Pratik-Raj-Resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/pratik-raj-1330b8376/) · [Email me](mailto:prarik23raj@gmail.com) · [Portfolio](https://o5pratik.github.io/pratik-raj-cyber-portfolio/)
 
 ## Selected projects
 
