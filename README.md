@@ -1,6 +1,8 @@
-# Pratik Raj · Software developer
+# Pratik Raj
 
-I’m a computer science student at **VIT Chennai** (B.Tech., 2029) looking for a **software engineering internship**. I’ve shipped an Android diary, built a Spring Boot API and worked on a five-drone rescue simulation.
+**Computer Science Student · Android & Backend Development**
+
+I’m pursuing my B.Tech. at **VIT Chennai** (2029) and looking for a **software engineering internship**. I’ve shipped an Android diary, built a Spring Boot API and worked on a five-drone rescue simulation.
 
 **[Résumé (PDF)](https://github.com/o5pratik/o5pratik/blob/main/Pratik-Raj-Resume.pdf)** · **[Portfolio](https://o5pratik.github.io/pratik-raj-cyber-portfolio/)** · [LinkedIn](https://www.linkedin.com/in/pratik-raj-1330b8376/) · [Email me](mailto:prarik23raj@gmail.com)
 
@@ -18,4 +20,4 @@ Each preview opens in your browser without a sign-in.
 
 ## Experience
 
-During a four-week **SoluLab** campus ambassador internship, I tested mobile apps and reported bugs to the product team. I was also a **V-Vortex Hackathon finalist**.
+During a four-week **SoluLab** campus ambassador internship, I tested mobile apps and reported bugs to the product team.
